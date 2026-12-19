@@ -15,7 +15,7 @@
     "json"
   ],
   "author": "pavel grabovets",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@babel/core": "^7.23.0",
     "@babel/preset-env": "^7.22.20",
